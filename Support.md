@@ -1,1 +1,1 @@
-For suggestions, ideas, or contributions contact 
+For suggestions, ideas, or contributions contact [biochill](https://github.com/biochill) or [monsterkodi](https://github.com/monsterkodi).
