@@ -12,6 +12,4 @@ All ingame graphics and audio material are copyrighted by their respective owner
 
 For support please refer to the [[Support|support]] wiki page.
 
-Please refrain from releasing your own game copy on App Stores.
-
-_TODO: link to App Stores_
+Please refrain from releasing your own game clone on App Stores.
