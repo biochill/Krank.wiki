@@ -1,1 +1,1 @@
-For suggestions, ideas, or contributions contact [biochill](https://github.com/biochill) or [monsterkodi](https://github.com/monsterkodi).
+For suggestions, ideas, or contributions contact [Sven Thoennissen](https://github.com/biochill).
