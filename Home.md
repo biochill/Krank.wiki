@@ -4,7 +4,7 @@ Krank is a game of skill where the player solves puzzles with particles.
 The game provides 30 levels and three difficulty stages.
 Ambient musical themes and sound effects add to a relaxed and enjoyable gaming experience.
 
-The game was originally incepted by [monsterkodi](https://github.com/monsterkodi) in 2006. Based on the original Python code, an iOS port was written by [biochill](https://github.com/biochill) and [monsterkodi](https://github.com/monsterkodi) in 2010. Finally, the app was updated and rewritten for iOS 9 and tvOS by [biochill](https://github.com/biochill) in 2015 and released in iOS and Apple TV® App Stores in 2016.
+The game was originally incepted by [monsterkodi](https://github.com/monsterkodi) and released for PC and Mac in 2006. Based on the original Python code, an iOS port was written by [biochill](https://github.com/biochill) and [monsterkodi](https://github.com/monsterkodi) in 2010. Finally, the app was updated and rewritten for iOS 9 and tvOS by [biochill](https://github.com/biochill) in 2015 and released in iOS and Apple TV® App Stores in 2016.
 
 All ingame graphics and audio material are copyrighted by their respective owners as mentioned in the app.
 
